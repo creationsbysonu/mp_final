@@ -122,7 +122,7 @@ WSGI_APPLICATION = 'majorproject.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'MajorProject',
+        'NAME': 'majorproject',
         'USER':'root',
         'PASSWORD': 'guptasonu',
         'HOST': '127.0.0.1',

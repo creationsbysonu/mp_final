@@ -49,7 +49,7 @@ export default function HomeContent() {
         </p>
         <motion.a
           whileHover={{ scale: 1.05 }}
-          href="#image-search"
+          href="image-search"
           className="inline-flex items-center gap-2 px-6 py-3 bg-white text-primary font-bold rounded-full shadow-lg dark:text-black hover:bg-gray-100 transition"
         >
           <Camera className="w-5 h-5" />

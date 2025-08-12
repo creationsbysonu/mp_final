@@ -26,6 +26,7 @@ import ResetPasswordRequestPage from './pages/ResetPasswordRequestPage';
 import ResetPasswordConfirmPage from './pages/ResetPasswordConfirmPage';
 import SearchResults from "./components/SearchResults";
 import ProductDetailPage from "./components/ProductDetailPage";
+import ImageSearch from './pages/ImageSearch';
 
 function App() {
   return (
@@ -54,6 +55,7 @@ function App() {
             <Route path="/reset-password" element={<ResetPasswordRequestPage />} />
             <Route path="/reset-password/:uidb64/:token" element={<ResetPasswordConfirmPage />} />
             <Route path="/product/:id" element={<ProductDetailPage />} />
+            <Route path="/image-search" element={<ImageSearch />} />
 
             {/* product serach */}
             <Route path="/search-results" element={<SearchResults />} />
